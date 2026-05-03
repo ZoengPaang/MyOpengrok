@@ -1,0 +1,15 @@
+.DS_Store
+
+# OpenGrok generated data. Recreate with scripts/index-background.sh.
+data/
+logs/
+
+# Downloaded OpenGrok release artifacts. Recreate from Note.md / README.md.
+dist/
+
+# Local Tomcat runtime base. Recreate with scripts/deploy.sh.
+tomcat-base/
+
+# Python caches
+__pycache__/
+*.pyc

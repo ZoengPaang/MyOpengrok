@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.opengrok.aosp</string>
+  <key>WorkingDirectory</key>
+  <string>/Users/zoengpaang/Workspace/aosp/opengrok</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>-lc</string>
+    <string>source "/Users/zoengpaang/Workspace/aosp/opengrok/scripts/env.sh"; export CATALINA_PID="$CATALINA_BASE/temp/catalina.pid"; exec "$CATALINA_HOME/bin/catalina.sh" run</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <false/>
+  <key>StandardOutPath</key>
+  <string>/Users/zoengpaang/Workspace/aosp/opengrok/tomcat-base/logs/catalina.out</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/zoengpaang/Workspace/aosp/opengrok/tomcat-base/logs/catalina.out</string>
+</dict>
+</plist>
